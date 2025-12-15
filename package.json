@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "devextreme": "^21.2.5",
+    "devextreme-react": "^21.2.5",
     "next": "16.0.8",
     "react": "19.2.1",
     "react-dom": "19.2.1"
